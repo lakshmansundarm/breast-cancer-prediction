@@ -45,9 +45,9 @@ Results on the 114-case test set (72 benign, 42 malignant):
 
 **Limitations:** these figures come from a single train/test split with default hyperparameters, so differences of one or two cases between models are within noise. Cross-validation would give a more reliable ranking. This is a learning project, not a clinical tool.
 
-![Model comparison](screenshots/comparison.png)
+![Model comparison](screenshots/comparison.png.png)
 
-![SVM confusion matrix](screenshots/confusion_matrix.png)
+![SVM confusion matrix](screenshots/confusion_matrix.png.png)
 
 ## Technologies Used
 
@@ -138,7 +138,7 @@ streamlit run app.py
 
 ### Upload and Dataset Preview
 
-![Upload](screenshots/upload.png)
+![Upload](screenshots/upload.png.png)
 
 ### Exploratory Data Analysis (EDA)
 
